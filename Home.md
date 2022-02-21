@@ -1,1 +1,1 @@
-Welcome to the GoodBrowserGames wiki!
+# Good Browser Games
