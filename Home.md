@@ -37,9 +37,9 @@ GoodBrowserGames deverá ser uma comunidade web onde seus membros poderão compa
 
 3. O sistema deverá permitir que qualquer pessoa possa se cadastrar como membro.
 
-4. O sistema deverá permitir que o membro busque browser games por meio das seguintes opções:
-*buscar pelo nome ou por parte do nome
-*buscar pela categoria
+4. O sistema deverá permitir que o membro busque browser games por meio das seguintes opções:<br>
+* buscar pelo nome ou por parte do nome<br>
+* buscar pela categoria<br>
 
 5. O sistema deverá permitir que o membro avalie um browser game e caso já o tenha avaliado, tenha a opção de editar sua avaliação.
 
@@ -51,11 +51,11 @@ GoodBrowserGames deverá ser uma comunidade web onde seus membros poderão compa
 
 9. O sistema deverá fornecer recomendações de browser games para seu membro.
 
-10. O sistema deverá permitir que o administrador obtenha de acordo com um determinado período os seguintes relatórios de operação:
-*5 jogos que receberam maior número de avaliações 
-*5 membros que realizaram o maior número de avaliações 
-*5 jogos que têm a maior nota média de avaliação 
-*3 categorias que receberam maior número de avaliações
+10. O sistema deverá permitir que o administrador obtenha de acordo com um determinado período os seguintes relatórios de operação:<br>
+* 5 jogos que receberam maior número de avaliações <br>
+* 5 membros que realizaram o maior número de avaliações <br>
+* 5 jogos que têm a maior nota média de avaliação <br>
+* 3 categorias que receberam maior número de avaliações<br>
 
 
 # 5. Objetivos Não-Funcionais
