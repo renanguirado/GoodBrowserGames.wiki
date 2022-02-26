@@ -1,5 +1,13 @@
 # GBG (Good Browser Games)
 
+### Nome dos Integrantes
+
+	
+Renan Alvaro Guirado - 31906923
+Guilherme Henrique Battista Costa - 32051638 
+Ricardo Nogueira Brunelli - 32016808 
+Marcelo Hideki Ogushi Carrera - 32084201
+
 **índice**
 
 - [1. Introdução](#1-introdução)
