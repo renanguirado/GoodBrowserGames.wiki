@@ -34,7 +34,7 @@ GoodBrowserGames deverá ser uma comunidade web onde seus membros poderão compa
 # 3. Interessados
 
 Aqueles que irão se beneficiar diretamente e aqueles que serão afetados pelo GBG:
-&nbsp;* Administrador:
+* Administrador:
 * Membros:
 * Visitantes:
 
