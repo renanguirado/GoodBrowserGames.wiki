@@ -4,9 +4,9 @@
 
 	
 Renan Alvaro Guirado - 31906923<br>
-Guilherme Henrique Battista Costa - 32051638 
-Ricardo Nogueira Brunelli - 32016808 
-Marcelo Hideki Ogushi Carrera - 32084201
+Guilherme Henrique Battista Costa - 32051638<br>
+Ricardo Nogueira Brunelli - 32016808<br>
+Marcelo Hideki Ogushi Carrera - 32084201<br>
 
 **índice**
 
