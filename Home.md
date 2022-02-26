@@ -72,3 +72,7 @@ Aqueles que irão se beneficiar diretamente e aqueles que serão afetados pelo G
 A figura a seguir representa o diagrama de casos de uso do projeto:
 
 ![Use_case drawio (1)](https://user-images.githubusercontent.com/54807958/155037868-a3df4131-9484-462e-b2e7-ec2a1a9c1459.png)
+
+# 9. Modelo de Domínio
+
+![Modelo de Domínio drawio](https://user-images.githubusercontent.com/54807958/155862486-b4352d9b-0c00-4c9c-83f2-fbd0ff5229aa.png)
