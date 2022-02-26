@@ -3,7 +3,7 @@
 ### Nome dos Integrantes
 
 	
-Renan Alvaro Guirado - 31906923
+Renan Alvaro Guirado - 31906923<br>
 Guilherme Henrique Battista Costa - 32051638 
 Ricardo Nogueira Brunelli - 32016808 
 Marcelo Hideki Ogushi Carrera - 32084201
