@@ -34,7 +34,7 @@ GoodBrowserGames deverá ser uma comunidade web onde seus membros poderão compa
 # 3. Interessados
 
 Aqueles que irão se beneficiar diretamente e aqueles que serão afetados pelo GBG:
-* Administrador: Conseguirão navegar pelo site para cadastrar e editar browser games. Poderão editar as categorias existentes de browser games ou criar uma nova. Poderão obter relatórios sobre os browser games.
+* Administrador: Será o responsável por cadastrar e editar browser games. Poderão editar as categorias existentes de browser games ou criar uma nova. Poderão obter relatórios sobre os browser games.
 * Membros: Conseguirão navegar pelo site para encontrar e avaliar browser games. Poderão escolher entre buscar um browser game por nome ou categoria.
 * Visitantes: Conseguirão navegar pelo site para visualizar browser games ou se cadastrar como um membro.
 
