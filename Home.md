@@ -28,3 +28,36 @@ Marcelo Hideki Ogushi Carrera - 32084201<br>
 Atualmente há vários jogos disponíveis na web que podem ser jogados a partir do navegador, sem a necessidade de instalar nada mais. É o que estamos chamando neste documento de browser games.
 
 GoodBrowserGames deverá ser uma comunidade web onde seus membros poderão compartilhar as suas impressões sobre os browser gamers que já jogaram, identificando o que gostaram e o que não gostaram. Com estas informações, o GoodBrowserGames poderá dar para cada membro recomendações de browser games que ele ainda não conhece e que provavelmente irá gostar.
+
+# 4. Objetivos Funcionais
+
+1. O sistema deverá permitir que o administrador, e apenas ele, cadastre browser games.
+
+2. O sistema deverá permitir que o administrador, e apenas ele, edite a lista de categorias de jogos, podendo editar categorias já existentes ou criar novas.
+
+3. O sistema deverá permitir que qualquer pessoa possa se cadastrar como membro.
+
+4. O sistema deverá permitir que o membro busque browser games por meio das seguintes opções:
+*buscar pelo nome ou por parte do nome
+*buscar pela categoria
+
+5. O sistema deverá permitir que o membro avalie um browser game e caso já o tenha avaliado, tenha a opção de editar sua avaliação.
+
+6. O sistema deverá permitir que o membro visualize uma lista completa com as avaliações de determinado browser game.
+
+7. O sistema deverá permitir que o membro marque uma avaliação como “útil para mim”.
+
+8. O sistema deverá permitir que o membro visualize uma lista ordenada de browser games, de acordo com a quantidade de “útil para mim” que ele recebeu.
+
+9. O sistema deverá fornecer recomendações de browser games para seu membro.
+
+10. O sistema deverá permitir que o administrador obtenha de acordo com um determinado período os seguintes relatórios de operação:
+*5 jogos que receberam maior número de avaliações 
+*5 membros que realizaram o maior número de avaliações 
+*5 jogos que têm a maior nota média de avaliação 
+*3 categorias que receberam maior número de avaliações
+
+
+# 5. Objetivos Não-Funcionais
+
+A definir
