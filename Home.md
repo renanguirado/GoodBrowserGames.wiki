@@ -31,6 +31,8 @@ GoodBrowserGames deverá ser uma comunidade web onde seus membros poderão compa
 
 # 2. Escopo do projeto
 
+O escopo deste projeto é um sistema web que permite com que membros descubram e avaliem browser games, com o intuito de criar um ambiente simples onde qualquer um possa encontrar os jogos que gosta.
+
 # 3. Interessados
 
 Aqueles que irão se beneficiar diretamente e aqueles que serão afetados pelo GBG:
