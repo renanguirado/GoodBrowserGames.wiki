@@ -68,7 +68,7 @@ Aqueles que irão se beneficiar diretamente e aqueles que serão afetados pelo G
   * 5 jogos que têm a maior nota média de avaliação <br>
   * 3 categorias que receberam maior número de avaliações<br>
 
-# 4. Objetivos Não-Funcionais
+# 5. Objetivos Não-Funcionais
 
 A definir.
 
