@@ -78,6 +78,102 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 
 ![Use_case drawio (1)](https://user-images.githubusercontent.com/54807958/155037868-a3df4131-9484-462e-b2e7-ec2a1a9c1459.png)
 
+# 7. Descrição dos casos de uso principais
+
+### 7.1. Realizar Cadastro (CDU001)
+
+**Resumo:** Um visitante que acessa a página inicial da GBG tem a opção de tornar-se um membro. Tornando-se um membro, ele poderá avaliar e obter recomendações de browser games.
+**Ator principal:** Visitante
+**Pré-condições:** Nenhuma
+**Pós-condições:** O visitante está registrado como membro e consegue acessar as funções restritas aos membros da GBG.
+
+#### Fluxo principal
+1. O visitante seleciona a opção de tornar-se um membro.
+2. O sistema solicita os dados iniciais para o registro: nome completo, username, senha, data de nascimento, estado e país.
+3. O visitante fornece os dados solicitados.
+4. O sistema verifica se o username informado está disponível.
+5. O sistema verifica se a senha do visitante atende os critérios estabelecidos
+6. O sistema registra o visitante como membro.
+7. O sistema informa o visitante de que ele está registrado e pode acessar o sistema.
+###Fluxos de exceção
+####Passo 4 (username não está disponível):
+* O sistema verifica que o username escolhido já está sendo utilizado e solicita que o visitante escolha outro. O caso de uso retorna para o passo 2 do fluxo principal.
+####Passo 5 (senha não tem o mínimo de 6 caracteres):
+* O sistema verifica que a senha escolhida não atende os critérios apresentados e solicita que o visitante escolha outra senha. O caso de uso retorna para o passo 2 do fluxo principal.
+
+
+
+
+
+
+7.2. Avaliar filme (CDU002)
+Resumo: O membro irá realizar a avaliação de um browser game que ele já jogou.
+Ator principal: Membro
+Pré-condições: O usuário é um membro registrado da GBG.
+Pós-condições: A avaliação é registrada no sistema.
+Fluxo principal
+1.	O membro seleciona a opção de avaliar um browser game.
+2.	O sistema solicita ao membro uma avaliação de 1 a 5 estrelas e uma breve mensagem.
+3.	O membro fornece a avaliação, a mensagem e clica em confirmar.
+4.	O sistema apresenta a avaliação para o cliente e pede uma última confirmação.
+5.	O membro confirma que está de acordo com a avaliação que ele escreveu.
+6.	O sistema cria e registra a avaliação de determinado browser game.
+Fluxos alternativos
+Passo 5 (o cliente não confirma sua avaliação):
+•	O caso de uso retorna para o passo 3 do fluxo principal.
+
+
+
+
+
+
+
+
+
+
+
+7.3. Atualizar Cadastro (CDU003)
+Resumo: Um membro clica no menu do site e escolhe a opção de atualizar cadastro.
+Ator principal: Membro
+Pré-condições: Nenhuma
+Pós-condições: O Membro tem seu cadastro atualizado.
+Fluxo principal
+1.	O membro seleciona a opção de atualizar cadastro no menu do site.
+2.	O sistema carrega a tela de atualização de cadastro.
+3.	O membro escolhe as informações que deseja alterar.
+4.	O membro fornece os novos dados que serão utilizados.
+5.	O sistema verifica se os novos dados inseridos são válidos.
+6.	O sistema atualiza os dados do membro em questão
+Fluxos de exceção
+Passo 5 (dados inválidos):
+•	O caso de uso retorna para o passo 3 do fluxo principal.
+
+
+
+
+
+
+
+
+
+
+
+7 .4. Cadastrar Browser Games (CDU004)
+Resumo: O administrador cadastra um novo browser game no sistema.
+Ator principal: Administrador
+Pré-condições: Nenhuma
+Pós-condições: Um novo Browser é adicionado ao sistema.
+Fluxo principal
+1.	O administrador seleciona a opção de cadastrar um browser gane.
+2.	O sistema carrega a tela de cadastro de browser game.
+3.	O administrador fornece ao sistema o nome, categoria, URL de acesso ao jogo, URL do vídeo de demonstração, descrição e imagem ilustrativa.
+4.	O sistema valida as informações e cadastra o novo browser game
+5.	O sistema retornar ao menu de administrador
+Fluxos de exceção
+Passo 4 (informações inválidas):
+•	O caso de uso retorna para o passo 3 do fluxo principal.
+
+
 # 9. Modelo de Domínio
 
 ![Modelo de Domínio drawio](https://user-images.githubusercontent.com/54807958/155862486-b4352d9b-0c00-4c9c-83f2-fbd0ff5229aa.png)
