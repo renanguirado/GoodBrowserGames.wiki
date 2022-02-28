@@ -82,10 +82,10 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 
 ### 7.1. Realizar Cadastro (CDU001)
 
-**Resumo:** Um visitante que acessa a página inicial da GBG tem a opção de tornar-se um membro. Tornando-se um membro, ele poderá avaliar e obter recomendações de browser games.
-**Ator principal:** Visitante
-**Pré-condições:** Nenhuma
-**Pós-condições:** O visitante está registrado como membro e consegue acessar as funções restritas aos membros da GBG.
+**Resumo:** Um visitante que acessa a página inicial da GBG tem a opção de tornar-se um membro. Tornando-se um membro, ele poderá avaliar e obter recomendações de browser games.<br>
+**Ator principal:** Visitante<br>
+**Pré-condições:** Nenhuma<br>
+**Pós-condições:** O visitante está registrado como membro e consegue acessar as funções restritas aos membros da GBG.<br>
 
 #### Fluxo principal
 1. O visitante seleciona a opção de tornar-se um membro.
