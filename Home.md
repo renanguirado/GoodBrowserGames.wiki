@@ -102,78 +102,52 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 #### Passo 5 (senha não tem o mínimo de 6 caracteres):
 * O sistema verifica que a senha escolhida não atende os critérios apresentados e solicita que o visitante escolha outra senha. O caso de uso retorna para o passo 2 do fluxo principal.
 
-
-
-
-
-
-7.2. Avaliar filme (CDU002)
-Resumo: O membro irá realizar a avaliação de um browser game que ele já jogou.
-Ator principal: Membro
-Pré-condições: O usuário é um membro registrado da GBG.
-Pós-condições: A avaliação é registrada no sistema.
+### 7.2. Avaliar Browser Games (CDU002)
+**Resumo:** O membro irá realizar a avaliação de um browser game que ele já jogou.<br>
+**Ator principal:** Membro<br>
+**Pré-condições:** O usuário é um membro registrado da GBG.<br>
+**Pós-condições:** A avaliação é registrada no sistema.<br>
 Fluxo principal
-1.	O membro seleciona a opção de avaliar um browser game.
-2.	O sistema solicita ao membro uma avaliação de 1 a 5 estrelas e uma breve mensagem.
-3.	O membro fornece a avaliação, a mensagem e clica em confirmar.
-4.	O sistema apresenta a avaliação para o cliente e pede uma última confirmação.
-5.	O membro confirma que está de acordo com a avaliação que ele escreveu.
-6.	O sistema cria e registra a avaliação de determinado browser game.
+1. O membro seleciona a opção de avaliar um browser game.
+2. O sistema solicita ao membro uma avaliação de 1 a 5 estrelas e uma breve mensagem.
+3. O membro fornece a avaliação, a mensagem e clica em confirmar.
+4. O sistema apresenta a avaliação para o cliente e pede uma última confirmação.
+5. O membro confirma que está de acordo com a avaliação que ele escreveu.
+6. O sistema cria e registra a avaliação de determinado browser game.
 Fluxos alternativos
 Passo 5 (o cliente não confirma sua avaliação):
 •	O caso de uso retorna para o passo 3 do fluxo principal.
 
-
-
-
-
-
-
-
-
-
-
-7.3. Atualizar Cadastro (CDU003)
-Resumo: Um membro clica no menu do site e escolhe a opção de atualizar cadastro.
-Ator principal: Membro
-Pré-condições: Nenhuma
-Pós-condições: O Membro tem seu cadastro atualizado.
+### 7.3. Atualizar Cadastro (CDU003)
+**Resumo:** Um membro clica no menu do site e escolhe a opção de atualizar cadastro.<br>
+**Ator principal:** Membro<br>
+**Pré-condições:** Nenhuma<br>
+**Pós-condições:** O Membro tem seu cadastro atualizado.<br>
 Fluxo principal
-1.	O membro seleciona a opção de atualizar cadastro no menu do site.
-2.	O sistema carrega a tela de atualização de cadastro.
-3.	O membro escolhe as informações que deseja alterar.
-4.	O membro fornece os novos dados que serão utilizados.
-5.	O sistema verifica se os novos dados inseridos são válidos.
-6.	O sistema atualiza os dados do membro em questão
+1. O membro seleciona a opção de atualizar cadastro no menu do site.
+2. O sistema carrega a tela de atualização de cadastro.
+3. O membro escolhe as informações que deseja alterar.
+4. O membro fornece os novos dados que serão utilizados.
+5. O sistema verifica se os novos dados inseridos são válidos.
+6. O sistema atualiza os dados do membro em questão
 Fluxos de exceção
 Passo 5 (dados inválidos):
 •	O caso de uso retorna para o passo 3 do fluxo principal.
 
-
-
-
-
-
-
-
-
-
-
-7 .4. Cadastrar Browser Games (CDU004)
-Resumo: O administrador cadastra um novo browser game no sistema.
-Ator principal: Administrador
-Pré-condições: Nenhuma
-Pós-condições: Um novo Browser é adicionado ao sistema.
+### 7.4. Cadastrar Browser Games (CDU004)
+**Resumo:** O administrador cadastra um novo browser game no sistema.<br>
+**Ator principal:** Administrador<br>
+**Pré-condições:** Nenhuma<br>
+**Pós-condições:** Um novo Browser é adicionado ao sistema.<br>
 Fluxo principal
-1.	O administrador seleciona a opção de cadastrar um browser gane.
-2.	O sistema carrega a tela de cadastro de browser game.
-3.	O administrador fornece ao sistema o nome, categoria, URL de acesso ao jogo, URL do vídeo de demonstração, descrição e imagem ilustrativa.
-4.	O sistema valida as informações e cadastra o novo browser game
-5.	O sistema retornar ao menu de administrador
+1. O administrador seleciona a opção de cadastrar um browser gane.
+2. O sistema carrega a tela de cadastro de browser game.
+3. O administrador fornece ao sistema o nome, categoria, URL de acesso ao jogo, URL do vídeo de demonstração, descrição e imagem ilustrativa.
+4. O sistema valida as informações e cadastra o novo browser game
+5. O sistema retornar ao menu de administrador
 Fluxos de exceção
 Passo 4 (informações inválidas):
 •	O caso de uso retorna para o passo 3 do fluxo principal.
-
 
 # 9. Modelo de Domínio
 
