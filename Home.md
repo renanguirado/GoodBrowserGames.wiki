@@ -95,10 +95,11 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 5. O sistema verifica se a senha do visitante atende os critérios estabelecidos
 6. O sistema registra o visitante como membro.
 7. O sistema informa o visitante de que ele está registrado e pode acessar o sistema.
-###Fluxos de exceção
-####Passo 4 (username não está disponível):
+
+### Fluxos de exceção
+#### Passo 4 (username não está disponível):
 * O sistema verifica que o username escolhido já está sendo utilizado e solicita que o visitante escolha outro. O caso de uso retorna para o passo 2 do fluxo principal.
-####Passo 5 (senha não tem o mínimo de 6 caracteres):
+#### Passo 5 (senha não tem o mínimo de 6 caracteres):
 * O sistema verifica que a senha escolhida não atende os critérios apresentados e solicita que o visitante escolha outra senha. O caso de uso retorna para o passo 2 do fluxo principal.
 
 
