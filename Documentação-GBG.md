@@ -105,7 +105,7 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 ### 7.2. Avaliar Browser Games (CDU002)
 **Resumo:** O membro irá realizar a avaliação de um browser game que ele já jogou.<br>
 **Ator principal:** Membro<br>
-**Pré-condições:** O usuário é um membro registrado da GBG.<br>
+**Pré-condições:** O usuário é um membro registrado da GBG e já havia pesquisado um determinado Browser Game<br>
 **Pós-condições:** A avaliação é registrada no sistema.<br>
 #### Fluxo principal
 1. O membro seleciona a opção de avaliar um browser game.
