@@ -172,9 +172,15 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 #### Passo 5 (dados inválidos):
 * O caso de uso retorna para o passo 3 do fluxo principal.
 
+# 8. Protótipos de Tela
+
 # 9. Modelo de Domínio
 
 ![Modelo de Domínio drawio](https://user-images.githubusercontent.com/54807958/155862486-b4352d9b-0c00-4c9c-83f2-fbd0ff5229aa.png)
+
+# 10. Lista de decisões de arquitetura
+
+# 11. Diagrama de classes de Projeto
 
 # 12. Diagramas de sequência de Projeto
 
