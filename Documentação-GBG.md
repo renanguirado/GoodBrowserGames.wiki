@@ -167,7 +167,7 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 3.3 O membro seleciona uma das categorias.<br>
 3.4 O sistema apresenta uma lista dos browser games da categoria escolhida em ordem alfabética.<br>
 ### Fluxos de exceção
-#### Passo 6 (informações inválidas):
+#### Passo 6 (nome inválido):
 * O sistema verifica que não existe um browser game com aquele determinado nome e informa ao membro. O caso de uso retorna para o passo 3 do fluxo principal.
 
 # 9. Modelo de Domínio
