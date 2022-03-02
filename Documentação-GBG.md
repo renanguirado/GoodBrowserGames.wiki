@@ -114,7 +114,7 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 4. O sistema apresenta a avaliação para o cliente e pede uma última confirmação.
 5. O membro confirma que está de acordo com a avaliação que ele escreveu.
 6. O sistema cria e registra a avaliação de determinado browser game.
-### Fluxos alternativos
+### Fluxos de exceção
 #### Passo 5 (o cliente não confirma sua avaliação):
 * O caso de uso retorna para o passo 3 do fluxo principal.
 
@@ -148,6 +148,27 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 ### Fluxos de exceção
 #### Passo 4 (informações inválidas):
 * O caso de uso retorna para o passo 3 do fluxo principal.
+
+### 7.5. Buscar Browser Games (CDU002)
+**Resumo:** O membro irá realizar a busca de um browser game<br>
+**Ator principal:** Membro<br>
+**Pré-condições:** O usuário é um membro registrado da GBG <br>
+**Pós-condições:** Um browser game será devolvido ao membro.<br>
+#### Fluxo principal
+1. O membro seleciona a opção de buscar um browser game.
+2. O sistema fornece ao membro as opções para buscar um game.
+3. O membro seleciona a opção de busca pelo nome.
+4. O sistema solicita o nome do game que o membro deseja buscar.
+5. O membro fornece o nome do game.
+6. O sistema devolve ao membro o browser game na qual ele estava buscando.
+### Fluxo alternativo 1
+3.1 O membro seleciona a opção de busca pela categoria.
+3.2 O sistema fornece ao membro uma lista das categorias cadastradas.
+3.3 O membro seleciona uma das categorias.
+3.4 O sistema apresenta uma lista dos browser games da categoria escolhida em ordem alfabética.
+### Fluxos de exceção
+#### Passo 6 (informações inválidas):
+* O sistema verifica que não existe um browser game com aquele determinado nome e informa ao membro. O caso de uso retorna para o passo 3 do fluxo principal.
 
 # 9. Modelo de Domínio
 
