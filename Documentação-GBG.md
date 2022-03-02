@@ -162,10 +162,10 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 5. O membro fornece o nome do game.
 6. O sistema devolve ao membro o browser game na qual ele estava buscando.
 ### Fluxo alternativo 1
-3. 1 O membro seleciona a opção de busca pela categoria.
-3. 2 O sistema fornece ao membro uma lista das categorias cadastradas.
-3. 3 O membro seleciona uma das categorias.
-3. 4 O sistema apresenta uma lista dos browser games da categoria escolhida em ordem alfabética.
+3.1 O membro seleciona a opção de busca pela categoria.<br>
+3.2 O sistema fornece ao membro uma lista das categorias cadastradas.<br>
+3.3 O membro seleciona uma das categorias.<br>
+3.4 O sistema apresenta uma lista dos browser games da categoria escolhida em ordem alfabética.<br>
 ### Fluxos de exceção
 #### Passo 6 (informações inválidas):
 * O sistema verifica que não existe um browser game com aquele determinado nome e informa ao membro. O caso de uso retorna para o passo 3 do fluxo principal.
