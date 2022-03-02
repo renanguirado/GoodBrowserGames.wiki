@@ -118,40 +118,7 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 #### Passo 5 (o cliente não confirma sua avaliação):
 * O caso de uso retorna para o passo 3 do fluxo principal.
 
-### 7.3. Atualizar Cadastro (CDU003)
-**Resumo:** Um membro clica no menu do site e escolhe a opção de atualizar cadastro.<br>
-**Ator principal:** Membro<br>
-**Pré-condições:** Nenhuma<br>
-**Pós-condições:** O Membro tem seu cadastro atualizado.<br>
-#### Fluxo principal
-1. O membro seleciona a opção de atualizar cadastro no menu do site.
-2. O sistema carrega a tela de atualização de cadastro.
-3. O membro escolhe as informações que deseja alterar.
-4. O membro fornece os novos dados que serão utilizados.
-5. O sistema verifica se os novos dados inseridos são válidos.
-6. O sistema atualiza os dados do membro em questão
-### Fluxos de exceção
-#### Passo 5 (dados inválidos):
-* O caso de uso retorna para o passo 3 do fluxo principal.
-
-### 7.4. Cadastrar Browser Games (CDU004)
-**Resumo:** O administrador cadastra um novo browser game no sistema.<br>
-**Ator principal:** Administrador<br>
-**Pré-condições:** Nenhuma<br>
-**Pós-condições:** Um novo Browser é adicionado ao sistema.<br>
-#### Fluxo principal
-1. O administrador seleciona a opção de cadastrar um browser gane.
-2. O sistema carrega a tela de cadastro de browser game.
-3. O administrador fornece ao sistema o nome, categoria, URL de acesso ao jogo, URL do vídeo de demonstração, descrição e imagem ilustrativa.
-4. O sistema valida as informações e cadastra o novo browser game.
-5. O sistema informa que o game foi cadatrado com sucesso.
-6. O sistema retornar ao menu de administrador.
-
-### Fluxos de exceção
-#### Passo 4 (informações inválidas):
-* O caso de uso retorna para o passo 3 do fluxo principal.
-
-### 7.5. Buscar Browser Games (CDU002)
+### 7.3. Buscar Browser Games (CDU003)
 **Resumo:** O membro irá realizar a busca de um browser game<br>
 **Ator principal:** Membro<br>
 **Pré-condições:** O usuário é um membro registrado da GBG <br>
@@ -172,6 +139,54 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 #### Passo 6 (nome inválido):
 * O sistema verifica que não existe um browser game com aquele determinado nome e informa ao membro. O caso de uso retorna para o passo 3 do fluxo principal.
 
+### 7.4. Cadastrar Browser Games (CDU004)
+**Resumo:** O administrador cadastra um novo browser game no sistema.<br>
+**Ator principal:** Administrador<br>
+**Pré-condições:** Nenhuma<br>
+**Pós-condições:** Um novo Browser é adicionado ao sistema.<br>
+#### Fluxo principal
+1. O administrador seleciona a opção de cadastrar um browser gane.
+2. O sistema carrega a tela de cadastro de browser game.
+3. O administrador fornece ao sistema o nome, categoria, URL de acesso ao jogo, URL do vídeo de demonstração, descrição e imagem ilustrativa.
+4. O sistema valida as informações e cadastra o novo browser game.
+5. O sistema informa que o game foi cadatrado com sucesso.
+6. O sistema retornar ao menu de administrador.
+
+### Fluxos de exceção
+#### Passo 4 (informações inválidas):
+* O caso de uso retorna para o passo 3 do fluxo principal.
+
+### 7.5. Atualizar Cadastro (CDU005)
+**Resumo:** Um membro clica no menu do site e escolhe a opção de atualizar cadastro.<br>
+**Ator principal:** Membro<br>
+**Pré-condições:** Nenhuma<br>
+**Pós-condições:** O Membro tem seu cadastro atualizado.<br>
+#### Fluxo principal
+1. O membro seleciona a opção de atualizar cadastro no menu do site.
+2. O sistema carrega a tela de atualização de cadastro.
+3. O membro escolhe as informações que deseja alterar.
+4. O membro fornece os novos dados que serão utilizados.
+5. O sistema verifica se os novos dados inseridos são válidos.
+6. O sistema atualiza os dados do membro em questão
+### Fluxos de exceção
+#### Passo 5 (dados inválidos):
+* O caso de uso retorna para o passo 3 do fluxo principal.
+
 # 9. Modelo de Domínio
 
 ![Modelo de Domínio drawio](https://user-images.githubusercontent.com/54807958/155862486-b4352d9b-0c00-4c9c-83f2-fbd0ff5229aa.png)
+
+# 12. Diagramas de sequência de Projeto
+
+## 12.1. Realizar Cadastro (CDU001)
+![Diag_Seq_cadastrarMembro](https://user-images.githubusercontent.com/54807958/156276610-0498eab0-9058-41f9-87ae-88ba4a7b5732.png)
+
+## 12.2. Avaliar Browser Games (CDU002)
+![Diag_Seq_aval](https://user-images.githubusercontent.com/54807958/156276563-a4b55e56-a879-42a6-97cc-52de9de2f8ab.png)
+
+## 12.3. Buscar Browser Games (CDU003)
+![Diag_Seq_busca](https://user-images.githubusercontent.com/54807958/156276627-3445e1e1-0633-4340-9d62-0142a98fead0.png)
+
+## 12.4. Cadastrar Browser Games (CDU004)
+![Diag_Seq_cadastrarGame](https://user-images.githubusercontent.com/54807958/156276636-ccf616b9-b66b-4b2b-a88d-157c2a788f61.png)
+
