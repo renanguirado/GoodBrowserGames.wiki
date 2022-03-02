@@ -143,8 +143,10 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 1. O administrador seleciona a opção de cadastrar um browser gane.
 2. O sistema carrega a tela de cadastro de browser game.
 3. O administrador fornece ao sistema o nome, categoria, URL de acesso ao jogo, URL do vídeo de demonstração, descrição e imagem ilustrativa.
-4. O sistema valida as informações e cadastra o novo browser game
-5. O sistema retornar ao menu de administrador
+4. O sistema valida as informações e cadastra o novo browser game.
+5. O sistema informa que o game foi cadatrado com sucesso.
+6. O sistema retornar ao menu de administrador.
+
 ### Fluxos de exceção
 #### Passo 4 (informações inválidas):
 * O caso de uso retorna para o passo 3 do fluxo principal.
