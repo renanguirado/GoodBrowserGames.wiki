@@ -168,12 +168,11 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 #### Fluxo principal
 1. O membro seleciona a opção de atualizar cadastro no menu do site.
 2. O sistema carrega a tela de atualização de cadastro.
-3. O membro escolhe as informações que deseja alterar.
-4. O membro fornece os novos dados que serão utilizados.
-5. O sistema verifica se os novos dados inseridos são válidos.
-6. O sistema atualiza os dados do membro em questão
+3. O membro fornece os novos dados que serão utilizados e pressiona o botão atualizar.
+4. O sistema verifica se os novos dados inseridos são válidos.
+5. O sistema atualiza os dados do membro em questão
 ### Fluxos de exceção
-#### Passo 5 (dados inválidos):
+#### Passo 4 (dados inválidos):
 * O caso de uso retorna para o passo 3 do fluxo principal.
 
 # 8. Protótipos de Tela
