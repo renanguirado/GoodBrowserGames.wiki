@@ -207,19 +207,19 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 
 # 10. Lista de decisões de arquitetura
 
-###Front-end
+### Front-end
 * HTML
 * CSS
 * JavaScript
 
-###Back-end
+### Back-end
 * Python
 * Framework Django - Padrão de projeto MVT (Model, View, Template)
 
-###Base de Dados
+### Base de Dados
 * A definir
 
-###Hospedagem do Web APP
+### Hospedagem do Web APP
 * A definir
 
 # 11. Diagrama de classes de Projeto
