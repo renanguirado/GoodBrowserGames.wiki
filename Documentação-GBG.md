@@ -174,6 +174,20 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 
 # 8. Protótipos de Tela
 
+![Home](https://user-images.githubusercontent.com/54807958/156898104-9a6d6bc9-bf13-42ea-9dc2-7cad3fb3bbbb.png)
+
+![Login](https://user-images.githubusercontent.com/54807958/156898131-f76f31ed-1f73-40ff-ada8-8baed392cd71.png)
+
+![Cadastro](https://user-images.githubusercontent.com/54807958/156898134-0ea06bff-3614-4e24-b542-ba8132c43afb.png)
+
+![Admin Menu](https://user-images.githubusercontent.com/54807958/156898144-e9714186-0a95-4fb0-96d9-166c15e144a9.png)
+
+![Admin Cadastro](https://user-images.githubusercontent.com/54807958/156898143-b996aadd-ec7b-47d1-a1df-fc810786c19f.png)
+
+![Avaliações](https://user-images.githubusercontent.com/54807958/156898152-7bc23558-4ad3-403f-8e22-64e6dbcb2486.png)
+
+![Avaliar](https://user-images.githubusercontent.com/54807958/156898154-3fec07b0-19f7-47c9-8497-4715bea386a6.png)
+
 # 9. Modelo de Domínio
 
 ![Modelo de Domínio drawio](https://user-images.githubusercontent.com/54807958/155862486-b4352d9b-0c00-4c9c-83f2-fbd0ff5229aa.png)
