@@ -70,7 +70,11 @@ Aqueles que irão se beneficiar diretamente e aqueles que serão afetados pelo G
 
 # 5. Objetivos Não-Funcionais
 
-A definir.
+a. O sistema deverá possuir uma interface simples e fácil de compreender
+
+b. O sistema deverá ser capaz de sustentar 20 usuários simultâneos
+
+c. O sistema deverá estar operacional por pelo menos 70% do tempo
 
 # 6. Casos de Uso
 
