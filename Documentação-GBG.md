@@ -237,3 +237,6 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 ## 12.4. Cadastrar Browser Games (CDU004)
 ![Diag_Seq_cadastrarGame](https://user-images.githubusercontent.com/54807958/156276636-ccf616b9-b66b-4b2b-a88d-157c2a788f61.png)
 
+## 12.5. Atualizar Cadastro (CDU005)
+![Diag_Seq_atualizarCadastro](https://user-images.githubusercontent.com/54807958/156900803-e2691f54-6ce3-453a-b5e5-1d4f5ca9c4a7.png)
+
