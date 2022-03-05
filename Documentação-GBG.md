@@ -223,6 +223,8 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 
 # 11. Diagrama de classes de Projeto
 
+![Diag_Classes](https://user-images.githubusercontent.com/54807958/156903388-50811f93-707f-4d21-b747-e108e063cdcb.png)
+
 # 12. Diagramas de sequência de Projeto
 
 ## 12.1. Realizar Cadastro (CDU001)
