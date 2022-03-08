@@ -207,19 +207,23 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 # 10. Lista de decisões de arquitetura
 
 ### Front-end
+#### **Justificativa:** os 3 elementos a seguir são extremamente bem difundidos no atual mercado tecnológico e sua utilização e conhecida por todos os integrantes do grupo.
 * HTML
 * CSS
 * JavaScript
 
 ### Back-end
+#### **Justificativa:** O Python é a linguagem de programação na qual o grupo possui mais conhecimento e seu framework Django, que vem cresecendo muito nos últimos anos, nos fornecerá a capacidade de utiliza-la para gerir um web app.
 * Python
 * Framework Django - Padrão de projeto MVT (Model, View, Template)
 
 ### Base de Dados
+#### **Justificativa:** Como 3 dos componentes do grupo estão matriculados na matéria de tópicos de banco de dados, estamos aguardando mais algumas etapas para definir as características da base que iremos utilizar.
 * A definir
 
 ### Hospedagem do Web APP
-* A definir
+#### **Justificativa:** O Heroku é uma ferramenta de hospedagem gratuita que já foi utilizada por alguns integrantes do grupo, porém tudo está suscetível a mudanças nesse aspecto.
+* Heroku
 
 # 11. Diagrama de classes de Projeto
 
