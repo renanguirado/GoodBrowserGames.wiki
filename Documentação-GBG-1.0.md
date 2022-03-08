@@ -19,7 +19,7 @@ Marcelo Hideki Ogushi Carrera - 32084201<br>
 - [7. Descrição dos casos de uso principais](#7-casos-de-uso-principais)
 - [8. Protótipos de Tela](#8-protótipos-de-tela)
 - [9. Modelo de domínio](#9-modelo-de-domínio)
-- [10. Lista de decisões de arquitetura](#10-lista-arquitetura)
+- [10. Lista de decisões de arquitetura](#10-lista-de-decisões-de-arquitetura)
 - [11. Diagrama de classes de Projeto](#11-diagrama-de-classes-de-projeto)
 - [12. Diagramas de sequência de Projeto](#12-diagramas-de-sequência-de-projeto)
 
