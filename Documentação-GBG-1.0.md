@@ -80,7 +80,7 @@ c. O sistema deverá estar operacional por pelo menos 70% do tempo
 
 A figura a seguir representa o diagrama de casos de uso do projeto:
 
-![Use_case drawio (1)](https://user-images.githubusercontent.com/54807958/155037868-a3df4131-9484-462e-b2e7-ec2a1a9c1459.png)
+![Use_case drawio](https://user-images.githubusercontent.com/54807958/164504857-ab12881e-c414-4989-b22b-c1d168713561.png)
 
 # 7. Descrição dos casos de uso principais
 
