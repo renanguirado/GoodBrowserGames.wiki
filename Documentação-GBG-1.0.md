@@ -113,7 +113,7 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 **Pós-condições:** A avaliação é registrada no sistema.<br>
 #### Fluxo principal
 1. O membro seleciona a opção de avaliar um browser game.
-2. O sistema solicita ao membro uma avaliação de 1 a 5 estrelas e um breve comentário sobre o filme.
+2. O sistema solicita ao membro uma avaliação de 1 a 5 estrelas e um breve comentário sobre o browser game.
 3. O membro fornece a avaliação, o comentário e clica em confirmar.
 4. O sistema apresenta a avaliação para o cliente e pede uma última confirmação.
 5. O membro confirma que está de acordo com a avaliação que ele escreveu.
