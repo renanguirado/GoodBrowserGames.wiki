@@ -39,6 +39,7 @@ Aqueles que irão se beneficiar diretamente e aqueles que serão afetados pelo G
 * Administrador: Será o responsável por cadastrar e editar browser games. Poderão editar as categorias existentes de browser games ou criar uma nova. Poderão obter relatórios sobre os browser games.
 * Membros: Conseguirão navegar pelo site para encontrar e avaliar browser games. Poderão escolher entre buscar um browser game por nome ou categoria.
 * Visitantes: Conseguirão navegar pelo site para visualizar browser games ou se cadastrar como um membro.
+* Desenvolvedores: Conseguirão, por meio do sistema de avaliação de browser games, ter uma noção se os membros estão gostando ou não dos jogos adicionados.
 
 # 4. Objetivos Funcionais
 
@@ -75,6 +76,10 @@ a. O sistema deverá possuir uma interface simples e fácil de compreender
 b. O sistema deverá ser capaz de sustentar 20 usuários simultâneos
 
 c. O sistema deverá estar operacional por pelo menos 70% do tempo
+
+d. O sistema deverá ser um WEB APP
+
+e. O sistema deverá estar implementado em uma plataforma de hospedagem gratuita 
 
 # 6. Casos de Uso
 
@@ -202,7 +207,7 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 
 # 9. Modelo de Domínio
 
-![Modelo de Domínio drawio](https://user-images.githubusercontent.com/54807958/155862486-b4352d9b-0c00-4c9c-83f2-fbd0ff5229aa.png)
+![Modelo de Domínio drawio](https://user-images.githubusercontent.com/54807958/164547788-f9a71e19-3ca6-4056-93cd-725af4ca9064.png)
 
 # 10. Lista de decisões de arquitetura
 
@@ -218,8 +223,8 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 * Framework Django - Padrão de projeto MVT (Model, View, Template)
 
 ### Base de Dados
-#### Justificativa: Como 3 dos componentes do grupo estão matriculados na matéria de tópicos de banco de dados, estamos aguardando mais algumas etapas para definir as características da base que iremos utilizar.
-* A definir
+#### Justificativa: O Postgres é uma das base de dados que já vem integrada com serviço de hospedagem heroku, então a sua implantação será mais simples e efetiva.
+* Postgres
 
 ### Hospedagem do Web APP
 #### **Justificativa:** O Heroku é uma ferramenta de hospedagem gratuita que já foi utilizada por alguns integrantes do grupo, porém tudo está suscetível a mudanças nesse aspecto.
