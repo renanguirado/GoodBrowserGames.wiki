@@ -232,7 +232,7 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 
 # 11. Diagrama de classes de Projeto
 
-![Diag_Classes](https://user-images.githubusercontent.com/54807958/156903388-50811f93-707f-4d21-b747-e108e063cdcb.png)
+![Diag_classes_2 0](https://user-images.githubusercontent.com/54807958/164550855-b6e73bc0-7c6c-400e-863f-229558a4a950.png)
 
 # 12. Diagramas de sequência de Projeto
 
