@@ -223,8 +223,8 @@ A figura a seguir representa o diagrama de casos de uso do projeto:
 * Framework Django - Padrão de projeto MVT (Model, View, Template)
 
 ### Base de Dados
-#### Justificativa: O Postgres é uma das base de dados que já vem integrada com serviço de hospedagem heroku, então a sua implantação será mais simples e efetiva.
-* Postgres
+#### Justificativa: O PostgreSQL é uma das base de dados que já vem integrada com serviço de hospedagem heroku, então a sua implantação será mais simples e efetiva.
+* PostgreSQL
 
 ### Hospedagem do Web APP
 #### **Justificativa:** O Heroku é uma ferramenta de hospedagem gratuita que já foi utilizada por alguns integrantes do grupo, porém tudo está suscetível a mudanças nesse aspecto.
